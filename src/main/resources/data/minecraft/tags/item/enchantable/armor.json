@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "depthsofdanger:sun_hat",
+    "depthsofdanger:dust_goggles",
+    "depthsofdanger:turtle_shell_chestplate",
+    "depthsofdanger:turtle_shell_leggings",
+    "depthsofdanger:turtle_shell_boots"
+  ]
+}

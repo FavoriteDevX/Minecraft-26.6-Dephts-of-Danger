@@ -1,0 +1,24 @@
+{
+	"required": true,
+	"package": "dev.depthsofdanger.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"BlockBehaviourMixin",
+		"DispenserBlockMixin",
+		"FarmlandBlockMixin",
+		"ItemMixin",
+		"LivingEntityMixin",
+		"MobAccessor",
+		"MobMixin",
+		"PhantomMixin",
+		"PlayerMixin",
+		"SnowballMixin",
+		"StonecutterBlockMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "depthsofdanger:dust_goggles"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "depthsofdanger:dust_goggles"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "depthsofdanger:item/gun",
+  "textures": {
+    "layer0": "depthsofdanger:item/pistol"
+  }
+}

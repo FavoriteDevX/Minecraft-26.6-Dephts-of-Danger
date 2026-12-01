@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "depthsofdanger",
+	"version": "${version}",
+	"name": "Minecraft: Depths of Danger",
+	"description": "The survival & challenge update: thirst, heatstroke and mirages, sandstorms, animals that fight back, phantom bombers, tamed creepers, gunpowder fuses, spike traps, trapped vaults, craftable guns and the gear to survive it all.",
+	"authors": ["Depths of Danger contributors"],
+	"contact": {
+		"sources": "https://github.com/FavoriteDevX/Minecraft-26.6-Dephts-of-Danger",
+		"issues": "https://github.com/FavoriteDevX/Minecraft-26.6-Dephts-of-Danger/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/depthsofdanger/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.depthsofdanger.DepthsOfDanger"],
+		"client": ["dev.depthsofdanger.client.DepthsOfDangerClient"]
+	},
+	"mixins": [
+		"depthsofdanger.mixins.json",
+		{
+			"config": "depthsofdanger.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

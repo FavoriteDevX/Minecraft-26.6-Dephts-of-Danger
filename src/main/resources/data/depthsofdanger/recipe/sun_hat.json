@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "W": "minecraft:wheat"
+  },
+  "pattern": [
+    " W ",
+    "WWW"
+  ],
+  "result": {
+    "id": "depthsofdanger:sun_hat"
+  }
+}

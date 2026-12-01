@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "depthsofdanger:revolver",
+    "depthsofdanger:pistol",
+    "depthsofdanger:assault_rifle",
+    "depthsofdanger:sniper_rifle"
+  ]
+}

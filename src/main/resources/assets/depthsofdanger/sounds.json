@@ -1,0 +1,13 @@
+{
+  "block.crying_obsidian.sob": {
+    "subtitle": "subtitles.depthsofdanger.block.crying_obsidian.sob",
+    "sounds": [
+      {
+        "name": "entity.ghast.ambient",
+        "type": "event",
+        "pitch": 3.4,
+        "volume": 1.4
+      }
+    ]
+  }
+}

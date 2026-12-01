@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "dev.depthsofdanger.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"FogRendererAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

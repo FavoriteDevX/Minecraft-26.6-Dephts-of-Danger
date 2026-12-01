@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "depthsofdanger:sun_hat"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "depthsofdanger:sun_hat"
+      }
+    ]
+  }
+}

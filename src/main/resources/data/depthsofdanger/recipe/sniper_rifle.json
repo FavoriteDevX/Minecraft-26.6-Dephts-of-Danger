@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": "minecraft:spyglass",
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:diamond",
+    "B": "minecraft:iron_block"
+  },
+  "pattern": [
+    "S  ",
+    "IID",
+    " BI"
+  ],
+  "result": {
+    "id": "depthsofdanger:sniper_rifle"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "depthsofdanger:turtle_shell"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "depthsofdanger:turtle_shell"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "depthsofdanger:turtle_shell"
+      }
+    ]
+  }
+}

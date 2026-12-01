@@ -1,0 +1,45 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:copper",
+        "dyeable": {
+          "color_when_undyed": -4606560
+        }
+      },
+      {
+        "texture": "depthsofdanger:copper_patina_2"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "minecraft:copper",
+        "dyeable": {
+          "color_when_undyed": -4606560
+        }
+      },
+      {
+        "texture": "depthsofdanger:copper_patina_2"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:copper",
+        "dyeable": {
+          "color_when_undyed": -4606560
+        }
+      },
+      {
+        "texture": "depthsofdanger:copper_patina_2"
+      }
+    ]
+  },
+  "trim_overrides": [
+    {
+      "palette": "minecraft:trim/copper_darker",
+      "when": {
+        "material": "minecraft:copper"
+      }
+    }
+  ]
+}

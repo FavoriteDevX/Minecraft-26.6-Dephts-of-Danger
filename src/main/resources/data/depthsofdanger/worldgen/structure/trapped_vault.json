@@ -1,0 +1,6 @@
+{
+  "type": "depthsofdanger:trapped_vault",
+  "biomes": "#depthsofdanger:has_structure/trapped_vault",
+  "spawn_overrides": {},
+  "step": "underground_structures"
+}

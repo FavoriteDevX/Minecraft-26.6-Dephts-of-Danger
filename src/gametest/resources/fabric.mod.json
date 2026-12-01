@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "depthsofdanger-gametest",
+	"version": "1.0.0",
+	"name": "Depths of Danger - automated tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"dev.depthsofdanger.test.DepthsOfDangerGameTests"
+		],
+		"fabric-client-gametest": [
+			"dev.depthsofdanger.test.DepthsOfDangerClientGameTest"
+		]
+	},
+	"depends": {
+		"depthsofdanger": "*",
+		"fabric-gametest-api-v1": "*"
+	}
+}
