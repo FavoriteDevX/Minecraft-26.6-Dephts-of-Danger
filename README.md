@@ -8,6 +8,42 @@
 
 > Fan project made by the community. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. All art and code in this repository are original.
 
+### What's new at a glance
+
+**New survival mechanics**
+- 💧 **Thirst bar** above the hunger bar, with hydration, drinks, sipping from lakes and catching rain
+- ☀️ **Heatstroke** in deserts and badlands, with **mirages** of mobs that aren't there
+- 🌪️ **Sandstorms** in deserts (thick sand fog, *Sandblind*)
+- 🥛 **Calm**: milk before bed lets you sleep with monsters nearby
+- 🐝 **Bee allergies**: pollen makes you sneeze (honey cures it)
+
+**The world fights back**
+- 🐄 **Animals fight back** when you hit them
+- 👻 **Phantom bombers** carry creepers and drop them on you
+- ⚙️ **Stonecutters cut** whoever walks on them
+- 🌧️ **Slippery wet grass** in the rain
+- 😢 **Crying Obsidian sobs** on every pickaxe hit
+
+**Traps and exploration**
+- 🧨 **Gunpowder fuses**: pour gunpowder, light it, watch it run to the TNT
+- 🔱 **Spear spike traps**: spears in dispensers stab instead of flying out
+- 🏚️ **Trapped Vault**: a new buried structure full of traps and loot
+
+**Gear, enchantments and food**
+- 👒 **Sun Hat** · 🥽 **Dust Goggles**
+- 🐢 **Full turtle armor** (chestplate, leggings, boots) with **Shell Guard**
+- 🟩 **Copper armor oxidizes** as you wear it (scrape with an axe, wax with honeycomb)
+- 🛡️ **Parry** (shields) · 🎒 **Soulbound** (bundles keep their items on death)
+- 💀 **Mob head disguises** · 🟢 **Throwable slime balls** · 🐔 **Chicken parachute**
+- 🌾 **Feather Falling saves crops** · 🔨 **Anvil repair with iron**
+- 🍳 **Fried Egg** · 🍏 **Green Apple** · faster-to-eat snacks
+
+**Firearms and tamed creepers**
+- 🔫 **Revolver, Pistol, Assault Rifle and Sniper Rifle** (with scope), plus craftable **Bullets**
+- 💚 **Tamed creepers**: feed them gunpowder, then send them to explode at a marked spot with **Demolition Orders**
+
+Every item is detailed in the [full list of new inclusions](#list-of-new-inclusions), with [recipes](#recipes) and [screenshots](#every-feature-in-the-real-game) from the real game.
+
 ## I. The beginning: a survival game that stopped being dangerous
 
 Survival in Minecraft is solved by the second night. Food is everywhere, water does not matter, the sun never hurts, cows never fight back and the only thing between you and a full chest is a hole in the ground. Players keep asking for the same thing in a hundred different ways: *make the world push back*.
